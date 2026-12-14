@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite this repository."
+title: "BRAIN: Bio-inspired Relation Analysis Network — Forward TLR Research Edition"
+type: software
+authors:
+  - family-names: Elzheim
+version: 0.1.0
+repository-code: "https://github.com/Elzheim/BRAIN-Public"
+url: "https://github.com/Elzheim/BRAIN-Public"
+license: BSD-3-Clause
+abstract: "A training-free graph-dynamical front end for finite-domain, address-aware temporal relation evidence, bounded candidate sets and explicit uncertainty."
+keywords:
+  - relational inference
+  - graph dynamics
+  - sensory processing
+  - uncertainty
+  - reproducible research

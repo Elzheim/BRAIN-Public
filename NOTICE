@@ -1,0 +1,12 @@
+BRAIN — Bio-inspired Relation Analysis Network
+Copyright (c) 2026 Elzheim.
+
+Original research, system design and implementation contributions are credited to Elzheim (public author handle).
+
+License scope:
+* Original software, tests, executable examples, build/CI scripts and configuration: BSD-3-Clause (LICENSE).
+* Original prose and diagrams in README.md, docs/, AUTHORS.md, CONTRIBUTIONS.md, CONTRIBUTING.md and RESEARCH_PROVENANCE.md: CC BY 4.0 (LICENSE-DOCS). Cite the project and preserve attribution when sharing or adapting as required by CC BY 4.0.
+* Third-party material is not relicensed. In particular, retain the NumPy copyright and complete license notice at LICENSES/NumPy-BSD-3-Clause.txt with the adapted reduction schedule in brain_grid/kernels.cpp. See THIRD_PARTY_NOTICES.md.
+* No license to non-included private materials is granted here.
+
+Scholarly attribution is requested via CITATION.cff. It is not an added restriction on the standard software license. No claim of third-party endorsement is made.
